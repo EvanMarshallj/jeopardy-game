@@ -1,0 +1,64 @@
+.final-jeopardy-screen {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 4rem;
+    text-align: center;
+    border: 2px solid var(--secondary);
+    box-shadow: 0 0 40px rgba(6, 12, 233, 0.6);
+    animation: popIn 0.5s ease-out;
+}
+
+.final-jeopardy-screen h2 {
+    font-size: 4rem;
+    color: var(--secondary);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    margin-bottom: 1rem;
+}
+
+.category-reveal h3 {
+    font-size: 2.5rem;
+    color: var(--text-main);
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+}
+
+.instructions {
+    font-size: 1.5rem;
+    max-width: 600px;
+    line-height: 1.5;
+    color: #CCC;
+}
+
+.btn-reveal-final {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: var(--secondary);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-reveal-final:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.8);
+}
+
+.accepted-range {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #00FF66;
+    margin-top: 1rem;
+}

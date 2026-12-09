@@ -1,0 +1,43 @@
+.question-card {
+    background: var(--primary);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.question-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+    z-index: 1;
+}
+
+.question-card:hover:not(.answered) {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.5);
+    border-color: var(--secondary);
+}
+
+.question-card.answered {
+    background: rgba(0, 0, 0, 0.3);
+    cursor: default;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+.question-card .value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    z-index: 2;
+}

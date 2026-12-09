@@ -1,0 +1,108 @@
+.app-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+}
+
+.game-header {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-header h1 {
+  font-size: 4rem;
+  color: var(--secondary);
+  text-shadow: 0 0 20px rgba(255, 204, 0, 0.5), 4px 4px 0px #000;
+  margin: 0;
+  padding: 1rem;
+}
+
+.reset-btn {
+  position: absolute;
+  left: 2rem;
+  padding: 0.6rem 1rem;
+  font-family: var(--font-main);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.reset-btn:hover {
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.final-jeopardy-btn {
+  position: absolute;
+  right: 2rem;
+  padding: 1rem 2rem;
+  font-family: var(--font-main);
+  font-weight: 800;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: var(--bg-dark);
+  background: linear-gradient(135deg, #FFCC00 0%, #FFAA00 100%);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+}
+
+.final-jeopardy-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 204, 0, 0.8);
+}
+
+@media (max-width: 700px) {
+  #root {
+    padding: 0.75rem;
+  }
+
+  .app-container {
+    gap: 1rem;
+  }
+
+  .game-header {
+    min-height: 6rem;
+    padding-top: 3.5rem;
+  }
+
+  .game-header h1 {
+    max-width: 100%;
+    font-size: clamp(1.5rem, 7vw, 2.5rem);
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .reset-btn {
+    left: 0;
+    top: 0;
+  }
+
+  .final-jeopardy-btn {
+    right: 0;
+    top: 0;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
+
+.game-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}

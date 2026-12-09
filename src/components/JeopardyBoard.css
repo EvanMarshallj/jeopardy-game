@@ -1,0 +1,29 @@
+.jeopardy-board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    padding: 16px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.board-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    animation: slideColumnIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) backwards;
+    animation-delay: calc(0.12s * var(--col-index));
+}
+
+@keyframes slideColumnIn {
+    0% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

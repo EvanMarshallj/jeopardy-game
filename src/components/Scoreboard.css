@@ -1,0 +1,152 @@
+.scoreboard-container {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.player-score {
+    flex: 1 1 90px;
+    max-width: 150px;
+    min-width: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.player-score:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.player-name-input {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 0.2rem;
+    background: transparent;
+    border: none;
+    color: var(--text-main);
+    text-align: center;
+    width: 100%;
+    font-family: var(--font-main);
+    padding: 2px;
+    border-bottom: 1px solid transparent;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.player-name-input:focus {
+    outline: none;
+    cursor: text;
+    border-bottom: 1px solid var(--secondary);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.player-points {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.player-points.negative {
+    color: #ff4d4d;
+}
+
+.score-actions {
+    display: flex;
+    gap: 0.3rem;
+    width: 100%;
+}
+
+.score-btn {
+    flex: 1;
+    padding: 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.score-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.score-btn.minus:hover {
+    background: #ff4d4d;
+}
+
+.score-btn.plus:hover {
+    background: #00cc66;
+}
+
+.score-btn.crown {
+    background: rgba(255, 204, 0, 0.2);
+    font-size: 1rem;
+    border: 1px solid rgba(255, 204, 0, 0.4);
+}
+
+.score-btn.crown:hover {
+    background: rgba(255, 204, 0, 0.6);
+    box-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+    transform: scale(1.1);
+}
+
+.wager-container {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.wager-input {
+    width: 100%;
+    padding: 0.4rem;
+    font-size: 1.1rem;
+    font-family: inherit;
+    font-weight: 800;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--secondary);
+    color: var(--text-main);
+    border-radius: 4px;
+}
+
+.wager-input:focus {
+    outline: none;
+    background: rgba(0, 0, 0, 0.8);
+    border-color: #FFF;
+}
+
+@media (max-width: 700px) {
+    .scoreboard-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(86px, 1fr));
+        gap: 0.35rem;
+    }
+
+    .player-score {
+        max-width: none;
+        min-width: 0;
+    }
+
+    .player-points {
+        font-size: 1.25rem;
+    }
+}
+
+.wager-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    border-color: #555;
+    background: rgba(0, 0, 0, 0.6);
+    color: #AAA;
+}

@@ -1,0 +1,99 @@
+.winner-screen {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border: 4px solid var(--secondary);
+    box-shadow: 0 0 80px rgba(255, 204, 0, 0.4);
+    animation: winnerPop 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: rgba(6, 12, 233, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+.winner-screen::before,
+.winner-screen::after {
+    content: '⭐';
+    position: absolute;
+    font-size: 3rem;
+    animation: twinkle 1.5s infinite alternate;
+}
+
+.winner-screen::before {
+    top: 10%;
+    left: 10%;
+}
+
+.winner-screen::after {
+    top: 10%;
+    right: 10%;
+    animation-delay: 0.5s;
+}
+
+.trophy {
+    font-size: 8rem;
+    text-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    animation: bounceTrophy 2s infinite ease-in-out;
+}
+
+.congrats-text {
+    font-size: 2.5rem;
+    color: var(--text-main);
+    letter-spacing: 4px;
+}
+
+.winner-name {
+    font-size: 5rem;
+    color: var(--secondary);
+    text-shadow: 4px 4px 0 rgba(0, 0, 0, 0.8);
+}
+
+.winner-score {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-top: 2rem;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+}
+
+@keyframes winnerPop {
+    0% {
+        transform: scale(0.5) rotate(-10deg);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1) rotate(0);
+        opacity: 1;
+    }
+}
+
+@keyframes bounceTrophy {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}

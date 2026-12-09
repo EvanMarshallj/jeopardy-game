@@ -1,0 +1,71 @@
+{
+  "title": "The Cloud Kingdom Quiz",
+  "categories": [
+    {
+      "id": "cloud-kingdom",
+      "name": "CLOUD KINGDOM",
+      "questions": [
+        { "id": "cloud-1", "value": 100, "clue": "What is the floating kingdom's capital called?", "answer": "Nimbus Bay" },
+        { "id": "cloud-2", "value": 200, "clue": "Which tiny boats carry letters between the cloud islands?", "answer": "Wind-up mailboats" },
+        { "id": "cloud-3", "value": 300, "clue": "What color is the kingdom's moon in local storybooks?", "answer": "Lavender" },
+        { "id": "cloud-4", "value": 400, "clue": "What do the skywhales release to light the annual festival?", "answer": "Floating lanterns", "isDailyDouble": true, "funFact": "The skywhale chooses a new lantern pattern every year." },
+        { "id": "cloud-5", "value": 500, "clue": "How does the kingdom choose its new royal advisor?", "answer": "A yearly dance contest" }
+      ]
+    },
+    {
+      "id": "clockwork-forest",
+      "name": "CLOCKWORK FOREST",
+      "questions": [
+        { "id": "forest-1", "value": 100, "clue": "What kind of fruit grows on the forest's clock trees?", "answer": "Tick-tock apples" },
+        { "id": "forest-2", "value": 200, "clue": "Which birds announce the start of each hour?", "answer": "Cuckoo sparrows" },
+        { "id": "forest-3", "value": 300, "clue": "What do the forest's rabbits use instead of pockets?", "answer": "Little tool belts" },
+        { "id": "forest-4", "value": 400, "clue": "What happens when a clockwork tree loses a gear?", "answer": "It grows backward for a day" },
+        { "id": "forest-5", "value": 500, "clue": "Who keeps the oldest clock in the forest running?", "answer": "The midnight badger" }
+      ]
+    },
+    {
+      "id": "moon-market",
+      "name": "MOON MARKET",
+      "questions": [
+        { "id": "market-1", "value": 100, "clue": "What is the market's most popular snack?", "answer": "Stardust popcorn" },
+        { "id": "market-2", "value": 200, "clue": "What do shoppers use instead of coins?", "answer": "Shiny buttons" },
+        { "id": "market-3", "value": 300, "clue": "Which stall sells bottled dreams?", "answer": "The Sleepy Comet" },
+        { "id": "market-4", "value": 400, "clue": "What sound does the market bell make?", "answer": "A soft bubble-pop" },
+        { "id": "market-5", "value": 500, "clue": "On which night does the market appear?", "answer": "The thirteenth full moon" }
+      ]
+    },
+    {
+      "id": "tiny-inventions",
+      "name": "TINY INVENTIONS",
+      "questions": [
+        { "id": "inventions-1", "value": 100, "clue": "Which gadget folds a raindrop into a tiny umbrella?", "answer": "The drizzle-folding spoon" },
+        { "id": "inventions-2", "value": 200, "clue": "What does a pocket-sized cloud machine make?", "answer": "Personal shade" },
+        { "id": "inventions-3", "value": 300, "clue": "Which invention helps lost socks find their pairs?", "answer": "The sock compass" },
+        { "id": "inventions-4", "value": 400, "clue": "What does the whispering teapot do when it is ready?", "answer": "It tells a tiny joke" },
+        { "id": "inventions-5", "value": 500, "clue": "What powers the miniature lighthouse-in-a-jar?", "answer": "A trapped firefly" }
+      ]
+    },
+    {
+      "id": "undersea-library",
+      "name": "UNDERSEA LIBRARY",
+      "questions": [
+        { "id": "library-1", "value": 100, "clue": "Who welcomes visitors at the front desk?", "answer": "A reading octopus" },
+        { "id": "library-2", "value": 200, "clue": "What are the bookshelves made from?", "answer": "Curved seashells" },
+        { "id": "library-3", "value": 300, "clue": "How do visitors borrow a book?", "answer": "They trade a story" },
+        { "id": "library-4", "value": 400, "clue": "Which room is reserved for whale-sized books?", "answer": "The Deep Pages Hall" },
+        { "id": "library-5", "value": 500, "clue": "What keeps the library's paper pages dry?", "answer": "A bubble-glass dome" }
+      ]
+    },
+    {
+      "id": "mystery-kitchen",
+      "name": "MYSTERY KITCHEN",
+      "questions": [
+        { "id": "kitchen-1", "value": 100, "clue": "What is the chef's favorite invisible soup called?", "answer": "Mist broth" },
+        { "id": "kitchen-2", "value": 200, "clue": "Which spice makes pancakes float for one minute?", "answer": "Up-and-away cinnamon" },
+        { "id": "kitchen-3", "value": 300, "clue": "What do the kitchen mice bake every Tuesday?", "answer": "Crumb-sized pies" },
+        { "id": "kitchen-4", "value": 400, "clue": "Which utensil can stir a pot from across the room?", "answer": "The long-distance ladle" },
+        { "id": "kitchen-5", "value": 500, "clue": "What dessert appears only when everyone shares?", "answer": "The never-ending pudding" }
+      ]
+    }
+  ]
+}
